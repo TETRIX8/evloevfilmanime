@@ -1,6 +1,8 @@
-# AniX - Unofficial Web Client for Anixart
+# AniX · веб-клиент Anixart
 
-AniX is an unofficial web client for the Android application Anixart. It allows you to access and manage your Anixart account from a web browser on your desktop or laptop computer.
+В этой версии AniX можно открыть аккаунт Anixart с компьютера, найти закладки и работать с коллекциями.
+
+`#аниме` `#anixart` `#закладки`
 
 ## Disclaimer
 
